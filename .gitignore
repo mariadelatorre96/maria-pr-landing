@@ -1,0 +1,5 @@
+.DS_Store
+node_modules/
+.vercel
+apps-script.gs
+GUIA-DEPLOY.md

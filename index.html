@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>María PR — Consultora de marca, PR y estrategia</title>
+<meta name="description" content="Dirijo, doy la cara y orquesto a la mejor red para que tu marca crezca. Consultora boutique de PR, estrategia y comunicación en Guadalajara.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  :root{--ink:#0E0C0B;--paper:#F2EDE6;--clay:#A6786B;--clay-soft:#C9A599;--on-ink:#F2EDE6;--on-ink-soft:rgba(242,237,230,0.64);--on-ink-faint:rgba(242,237,230,0.40);--border-on-ink:rgba(242,237,230,0.22);}
+  html,body{background:var(--ink);}
+  body{font-family:'Helvetica Neue','Hanken Grotesk',Arial,sans-serif;color:var(--on-ink);-webkit-font-smoothing:antialiased;}
+  @keyframes mpr-drift{from{transform:scale(1.06) translate3d(0,0,0);}to{transform:scale(1.16) translate3d(-1.6%,-1.4%,0);}}
+  @keyframes mpr-fade{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
+  [data-bgfig] img{animation:none;}
+  [data-bgfig].is-active img{animation:mpr-drift 14s cubic-bezier(0.16,1,0.3,1) forwards;}
+  @media (prefers-reduced-motion:reduce){[data-bgfig].is-active img{animation:none;}}
+  #mpr-ctrl::placeholder,#mpr-stage input::placeholder{color:var(--on-ink-faint);}
+  #mpr-stage input:focus,#mpr-stage select:focus{border-bottom-color:#F2EDE6 !important;}
+  #mpr-stage select option{color:#0E0C0B;}
+  a{color:inherit;}
+  button:disabled{opacity:0.5;cursor:wait;}
+</style>
+</head>
+<body>
+<div id="mpr-stage" style="position:relative;width:100%;min-height:100dvh;overflow:hidden;display:flex;flex-direction:column;background:#0E0C0B;color:#F2EDE6;" data-screen-label="Landing">
+
+  <div style="position:absolute;inset:0;z-index:0;">
+    <figure data-bgfig class="is-active" style="position:absolute;inset:0;margin:0;opacity:1;transition:opacity 1.6s cubic-bezier(0.65,0,0.35,1);"><img src="assets/hero-runner-dusk.webp" alt="" style="width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.06) brightness(0.92);transform:scale(1.06);"/></figure>
+    <figure data-bgfig style="position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1.6s cubic-bezier(0.65,0,0.35,1);"><img src="assets/motion-runner.webp" alt="" style="width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.06) brightness(0.92);transform:scale(1.06);"/></figure>
+    <figure data-bgfig style="position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1.6s cubic-bezier(0.65,0,0.35,1);"><img src="assets/run-shadow.webp" alt="" style="width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.06) brightness(0.92);transform:scale(1.06);"/></figure>
+    <figure data-bgfig style="position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1.6s cubic-bezier(0.65,0,0.35,1);"><img src="assets/hero-tennis.webp" alt="" style="width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.06) brightness(0.92);transform:scale(1.06);"/></figure>
+    <figure data-bgfig style="position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1.6s cubic-bezier(0.65,0,0.35,1);"><img src="assets/highjump.webp" alt="" style="width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.06) brightness(0.92);transform:scale(1.06);"/></figure>
+  </div>
+  <div style="position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(10,9,8,0.74) 0%,rgba(10,9,8,0.42) 42%,rgba(10,9,8,0.18) 70%,rgba(10,9,8,0.32) 100%);"></div>
+  <div style="position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(10,9,8,0.46) 0%,rgba(10,9,8,0) 28%,rgba(10,9,8,0) 60%,rgba(10,9,8,0.6) 100%);"></div>
+
+  <header style="position:relative;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:clamp(20px,3.2vw,38px) clamp(20px,6vw,96px);">
+    <div style="font-weight:700;letter-spacing:0.26em;text-indent:0.26em;font-size:clamp(13px,1.2vw,16px);color:#F2EDE6;">MARÍA&nbsp;PR</div>
+    <nav style="display:flex;align-items:center;gap:clamp(16px,2.4vw,34px);">
+      <span style="font-weight:500;font-size:11px;letter-spacing:0.24em;text-transform:uppercase;color:rgba(242,237,230,0.64);">Guadalajara · MX — Worldwide</span>
+      <a href="#mpr-form" style="font-weight:500;font-size:11px;letter-spacing:0.24em;text-transform:uppercase;color:#F2EDE6;display:inline-flex;align-items:center;gap:0.7em;text-decoration:none;">Trabajemos juntos <span aria-hidden="true">→</span></a>
+    </nav>
+  </header>
+
+  <main style="position:relative;z-index:5;flex:1;min-height:0;display:grid;grid-template-columns:1.15fr 0.85fr;align-items:end;gap:clamp(28px,5vw,80px);padding:clamp(8px,2vh,24px) clamp(20px,6vw,96px) clamp(20px,3vh,48px);">
+    <div style="max-width:16ch;">
+      <div style="font-weight:500;font-size:11px;letter-spacing:0.3em;text-transform:uppercase;color:#C9A599;margin-bottom:clamp(12px,1.6vh,24px);">Consultora de marca · Brand strategy · PR</div>
+      <h1 style="font-weight:700;font-size:clamp(3.5rem,min(13vw,21vh),12rem);line-height:0.84;letter-spacing:-0.05em;color:#F2EDE6;margin:0;">María<span style="color:#A6786B;">.</span></h1>
+      <p style="margin-top:clamp(14px,1.8vh,28px);max-width:26ch;font-weight:500;font-size:clamp(0.98rem,1.35vw,1.3rem);line-height:1.32;letter-spacing:-0.015em;color:#F2EDE6;">Dirijo, doy la cara y orquesto a la mejor red <span style="color:rgba(242,237,230,0.64);">para que tu marca crezca.</span></p>
+      <p style="margin-top:12px;max-width:32ch;font-weight:400;font-size:clamp(0.82rem,0.95vw,0.98rem);line-height:1.45;letter-spacing:0;color:rgba(242,237,230,0.64);">I lead, I'm the face, and I bring the right people together to grow your brand.</p>
+    </div>
+
+    <div id="mpr-form" style="width:100%;max-width:440px;justify-self:end;">
+      <div style="font-weight:500;font-size:11px;letter-spacing:0.24em;text-transform:uppercase;color:rgba(242,237,230,0.64);display:flex;align-items:center;gap:12px;margin-bottom:clamp(18px,2vw,26px);"><span style="width:26px;height:1px;background:#C9A599;display:inline-block;"></span>Cuéntame de tu marca · Tell me about your brand</div>
+      <form id="mpr-contact" style="display:flex;flex-direction:column;gap:clamp(14px,2vh,20px);">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2vw,22px);">
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <label for="mpr-nombre" style="font-weight:500;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(242,237,230,0.40);">Nombre <span style="opacity:0.5;">/ Name</span></label>
+            <input id="mpr-nombre" name="nombre" placeholder="Nombre y apellido" required style="width:100%;font-family:inherit;font-size:15px;color:#F2EDE6;background:transparent;border:none;border-bottom:1px solid rgba(242,237,230,0.22);padding:10px 0;outline:none;border-radius:0;"/>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <label for="mpr-marca" style="font-weight:500;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(242,237,230,0.40);">Marca <span style="opacity:0.5;">/ Brand</span></label>
+            <input id="mpr-marca" name="marca" placeholder="Tu marca" style="width:100%;font-family:inherit;font-size:15px;color:#F2EDE6;background:transparent;border:none;border-bottom:1px solid rgba(242,237,230,0.22);padding:10px 0;outline:none;border-radius:0;"/>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2vw,22px);">
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <label for="mpr-email" style="font-weight:500;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(242,237,230,0.40);">Email</label>
+            <input id="mpr-email" name="email" type="email" placeholder="tu@correo.com" required style="width:100%;font-family:inherit;font-size:15px;color:#F2EDE6;background:transparent;border:none;border-bottom:1px solid rgba(242,237,230,0.22);padding:10px 0;outline:none;border-radius:0;"/>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <label for="mpr-ctrl" style="font-weight:500;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(242,237,230,0.40);">¿Qué necesitas? <span style="opacity:0.5;">/ What you need</span></label>
+            <select id="mpr-ctrl" name="meta" style="width:100%;font-family:inherit;font-size:15px;color:#F2EDE6;background:transparent;border:none;border-bottom:1px solid rgba(242,237,230,0.22);padding:10px 26px 10px 0;outline:none;border-radius:0;appearance:none;-webkit-appearance:none;cursor:pointer;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23F2EDE6' stroke-width='1.5'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E&quot;);background-repeat:no-repeat;background-position:right center;">
+              <option value="Escalar una marca">Escalar una marca · Scale a brand</option>
+              <option value="Co-crear desde cero">Co-crear desde cero · Build from scratch</option>
+              <option value="PR y prensa">PR y prensa · PR &amp; press</option>
+              <option value="Un lanzamiento">Un lanzamiento · A launch</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" id="mpr-submit" style="margin-top:6px;display:inline-flex;align-items:center;justify-content:center;gap:0.8em;width:100%;padding:17px 28px;font-family:inherit;font-weight:500;font-size:13px;letter-spacing:0.18em;text-transform:uppercase;color:#0E0C0B;background:#F2EDE6;border:1px solid #F2EDE6;border-radius:0;cursor:pointer;transition:background .28s,color .28s;">Trabajemos juntos <span aria-hidden="true" style="font-size:1.2em;line-height:1;">→</span></button>
+        <p id="mpr-note" style="font-size:11px;letter-spacing:0.02em;color:rgba(242,237,230,0.40);line-height:1.5;">Te respondo personalmente — I reply personally. Sin spam.</p>
+      </form>
+      <div id="mpr-success" style="display:none;">
+        <h3 style="font-weight:700;letter-spacing:-0.03em;font-size:clamp(1.6rem,3vw,2.4rem);color:#F2EDE6;margin:0 0 14px;">Gracias<span style="color:#A6786B;">.</span></h3>
+        <p style="font-size:14px;line-height:1.6;color:rgba(242,237,230,0.64);max-width:34ch;margin:0;">Recibí tu mensaje. Te escribo personalmente en menos de 48 horas para agendar una primera llamada.</p>
+      </div>
+    </div>
+  </main>
+
+  <div style="position:relative;z-index:5;padding:0 clamp(20px,6vw,96px);">
+    <div style="display:flex;align-items:center;justify-content:space-between;padding:clamp(16px,2vw,22px) 0 clamp(20px,2.6vw,30px);border-top:1px solid rgba(242,237,230,0.22);">
+      <span style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:rgba(242,237,230,0.40);">Guadalajara, México · Working with brands worldwide</span>
+      <div id="mpr-dots" style="display:flex;gap:8px;"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  // ====== CONFIG: pega aquí la URL de tu Google Apps Script (ver guía) ======
+  var FORM_ENDPOINT = "REEMPLAZA_CON_TU_URL_DE_APPS_SCRIPT";
+  // =========================================================================
+
+  // --- Carrusel de fondo (Ken-Burns + cross-fade) ---
+  var figs = Array.prototype.slice.call(document.querySelectorAll('#mpr-stage [data-bgfig]'));
+  var dotsWrap = document.getElementById('mpr-dots');
+  var idx = 0, timer = null, dots = [];
+  if (figs.length && dotsWrap){
+    dots = figs.map(function(_, i){
+      var b = document.createElement('button');
+      b.setAttribute('aria-label', 'Imagen ' + (i+1));
+      b.style.cssText = 'width:22px;height:2px;padding:0;border:none;cursor:pointer;transition:background .28s cubic-bezier(0.16,1,0.3,1);background:' + (i===0?'#F2EDE6':'rgba(242,237,230,0.40)');
+      b.addEventListener('click', function(){ go(i, true); });
+      dotsWrap.appendChild(b);
+      return b;
+    });
+    restart();
+  }
+  function go(n, manual){
+    figs[idx].classList.remove('is-active');
+    figs[idx].style.opacity = '0';
+    dots[idx].style.background = 'rgba(242,237,230,0.40)';
+    idx = (n + figs.length) % figs.length;
+    var img = figs[idx].querySelector('img');
+    img.style.animation = 'none'; void img.offsetWidth; img.style.animation = '';
+    figs[idx].classList.add('is-active');
+    figs[idx].style.opacity = '1';
+    dots[idx].style.background = '#F2EDE6';
+    if (manual) restart();
+  }
+  function restart(){ clearInterval(timer); timer = setInterval(function(){ go(idx+1); }, 6000); }
+
+  // --- Formulario → Google Sheet + correo ---
+  var form = document.getElementById('mpr-contact');
+  var success = document.getElementById('mpr-success');
+  var submitBtn = document.getElementById('mpr-submit');
+  var note = document.getElementById('mpr-note');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if (!form.checkValidity()){ form.reportValidity(); return; }
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = 'Enviando…';
+    var data = {
+      nombre: form.nombre.value,
+      marca: form.marca.value,
+      email: form.email.value,
+      meta: form.meta.value,
+      fecha: new Date().toLocaleString('es-MX')
+    };
+    fetch(FORM_ENDPOINT, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(data)
+    }).then(function(){
+      form.style.display = 'none';
+      success.style.display = 'block';
+      success.style.animation = 'mpr-fade .6s cubic-bezier(0.16,1,0.3,1)';
+    }).catch(function(){
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = 'Trabajemos juntos <span aria-hidden="true" style="font-size:1.2em;line-height:1;">→</span>';
+      note.textContent = 'Hubo un problema al enviar. Escríbeme a delatorrerobledomaria@gmail.com';
+      note.style.color = '#C9A599';
+    });
+  });
+})();
+</script>
+</body>
+</html>
